@@ -9,7 +9,7 @@ crate-type = ["cdylib"]
 
 [dependencies]
 worker = { version = "0.8", features = [] }
-worker-macros = { version = "0.8", features = [] }
+worker-macros = { version = "0.10", features = [] }
 serde = { version = "1", features = ["derive"] }
 
 tracing = "0.1"
